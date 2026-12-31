@@ -1,6 +1,6 @@
 // Add finalized groups here and place their exact prompt text in data/.
 window.STORYBOARD = [
-  {number:18, name:"荒废校园 · 校门口", time:"夜 · 外", groups:[{id:"G01", title:"白裂缝·坠落撞镜·副本结束", duration:18.4, shotCount:6, file:"data/18-G01.txt"}]},
+  {number:18, name:"荒废校园 · 校门口", time:"夜 · 外", groups:[{id:"G01", title:"白裂缝·坠落撞镜·副本结束", duration:26.2, shotCount:6, file:"data/18-G01.txt"}]},
   {number:19, name:"副本 · 结算荒原", time:"夜 · 外", groups:[]},
   {number:20, name:"龙国最高指挥中心 · 作战大厅", time:"夜 · 内", groups:[]},
   {number:21, name:"精神病院 · 病房", time:"内", groups:[]},
